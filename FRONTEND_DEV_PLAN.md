@@ -190,22 +190,22 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Build**
 
-- [ ] `useDashboard` hooks (TanStack Query) for: `GET /workouts/streak`, `GET /nutrition/summary?date=<today>`, `GET /metrics/latest`, `GET /goals/progress`, `GET /reminders?is_active=true`, `GET /metrics`, `GET /workouts`, `GET /nutrition?date=<today>`.
-- [ ] Page header: "Dashboard" + `Wed, 5 Nov · Your daily health snapshot`; right: **Quick Add** primary button opening an "ADD TO TODAY" dropdown (Log workout / Log meal / Add water / Log metrics, with icons) that opens the relevant drawer (stub now, wire in later phases) + initials avatar.
-- [ ] Greeting block: "Good morning, {first name}" (time-of-day aware) + "Here's your health snapshot for today."
-- [ ] **Four stat cards** (exact reference content):
-  - [ ] Workout Streak — "{n} days" hero value, "Longest: {n}" sub, orange flame icon tile, thin orange progress bar.
-  - [ ] Calories Today — "{used} / {goal}" + "kcal" caption, orange progress ring with %, "{pct}% of daily goal" sub.
-  - [ ] Water Today — "{used} / {goal} ml", blue progress bar, "{pct}% of daily goal" sub, "+ 250 ml" inline quick-add.
-  - [ ] Weight — "{n} kg" hero, "BMI {n}" pill badge, "↓ 0.6 kg" delta chip (green when trending toward the weight goal), scale icon tile.
-- [ ] **Today's Macros** card: header + "Balanced fuel for your goals" sub + "{total} g total" pill; three columns Protein / Carbs / Fat: "{used} g / {goal} g", tinted bar (teal / orange / violet), "{pct}% of goal".
-- [ ] **Weight Trend** card: "Last 30 days · kg" sub + delta pill (e.g. "-1.2 kg"), teal area/line chart from `GET /metrics`.
-- [ ] **Goals Progress** card: "View all" link; per-goal rows: label, "{current} / {target} {unit}", colored bar, "{pct}%".
-- [ ] **Today's Reminders** card: bell icon header; rows: type-tinted icon tile, title, "{time} · {type label}", iOS toggle (read-only now, wired in Phase 5).
-- [ ] **Last 7 Days** card: "Daily steps" sub + "Avg {n}" pill; blue rounded bars for the last 7 days (zero-filled).
-- [ ] **AI Insight** feature card: dark-teal gradient card, sparkle icon tile, "AI Insight of the week" micro-label, bold headline + 2–3 supporting lines from `POST /ai/insights` for the current week (user-triggered with loading + retry), "Show less / Show more" toggle.
-- [ ] Skeleton loaders for every card; graceful empty states ("No metrics yet", "No goals yet", …).
-- [ ] Goals for calories/water/macros: use `GET /goals/progress` when present; otherwise suggested defaults (2,200 kcal / 3,000 ml / 120P·250C·65F) explicitly labeled "Suggested goal" (Appendix E).
+- [x] `useDashboard` hooks (TanStack Query) for: `GET /workouts/streak`, `GET /nutrition/summary?date=<today>`, `GET /metrics/latest`, `GET /goals/progress`, `GET /reminders?is_active=true`, `GET /metrics`, `GET /workouts`, `GET /nutrition?date=<today>`.
+- [x] Page header: "Dashboard" + `Wed, 5 Nov · Your daily health snapshot`; right: **Quick Add** primary button opening an "ADD TO TODAY" dropdown (Log workout / Log meal / Add water / Log metrics, with icons) that opens the relevant drawer (stub now, wire in later phases) + initials avatar.
+- [x] Greeting block: "Good morning, {first name}" (time-of-day aware) + "Here's your health snapshot for today."
+- [x] **Four stat cards** (exact reference content):
+  - [x] Workout Streak — "{n} days" hero value, "Longest: {n}" sub, orange flame icon tile, thin orange progress bar.
+  - [x] Calories Today — "{used} / {goal}" + "kcal" caption, orange progress ring with %, "{pct}% of daily goal" sub.
+  - [x] Water Today — "{used} / {goal} ml", blue progress bar, "{pct}% of daily goal" sub, "+ 250 ml" inline quick-add.
+  - [x] Weight — "{n} kg" hero, "BMI {n}" pill badge, "↓ 0.6 kg" delta chip (green when trending toward the weight goal), scale icon tile.
+- [x] **Today's Macros** card: header + "Balanced fuel for your goals" sub + "{total} g total" pill; three columns Protein / Carbs / Fat: "{used} g / {goal} g", tinted bar (teal / orange / violet), "{pct}% of goal".
+- [x] **Weight Trend** card: "Last 30 days · kg" sub + delta pill (e.g. "-1.2 kg"), teal area/line chart from `GET /metrics`.
+- [x] **Goals Progress** card: "View all" link; per-goal rows: label, "{current} / {target} {unit}", colored bar, "{pct}%".
+- [x] **Today's Reminders** card: bell icon header; rows: type-tinted icon tile, title, "{time} · {type label}", iOS toggle (read-only now, wired in Phase 5).
+- [x] **Last 7 Days** card: "Daily steps" sub + "Avg {n}" pill; blue rounded bars for the last 7 days (zero-filled).
+- [x] **AI Insight** feature card: dark-teal gradient card, sparkle icon tile, "AI Insight of the week" micro-label, bold headline + 2–3 supporting lines from `POST /ai/insights` for the current week (user-triggered with loading + retry), "Show less / Show more" toggle.
+- [x] Skeleton loaders for every card; graceful empty states ("No metrics yet", "No goals yet", …).
+- [x] Goals for calories/water/macros: use `GET /goals/progress` when present; otherwise suggested defaults (2,200 kcal / 3,000 ml / 120P·250C·65F) explicitly labeled "Suggested goal" (Appendix E).
 
 **API used:** listed above.
 
@@ -219,10 +219,10 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] Dashboard renders real backend data for a user with entries and degrades cleanly for a brand-new user.
-- [ ] Charts match reference styling (colors, grid, tooltips, rounded bars).
-- [ ] Quick Add menu opens the correct flows (or navigates).
-- [ ] No layout shift; responsive down to 360px.
+- [x] Dashboard renders real backend data for a user with entries and degrades cleanly for a brand-new user.
+- [x] Charts match reference styling (colors, grid, tooltips, rounded bars).
+- [x] Quick Add menu opens the correct flows (or navigates).
+- [x] No layout shift; responsive down to 360px.
 
 ---
 

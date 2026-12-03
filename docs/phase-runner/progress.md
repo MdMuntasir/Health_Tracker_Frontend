@@ -2,15 +2,15 @@
 
 - plan: FRONTEND_DEV_PLAN.md
 - run-state: running
-- current-unit: 2
-- updated: 2026-12-03T15:10:00Z
+- current-unit: 3A
+- updated: 2026-12-03T15:45:00Z
 - git-checkpoints: on
 
 | Unit | Title | Status | Attempts | Checkpoint | Verified evidence |
 |------|-------|--------|----------|------------|-------------------|
 | 1 | Foundation, Design System & Authentication | verified | 1 | 0e36875 | npm run build exit 0; tsc --noEmit 0 errors; dist/_redirects exact; live auth register/me/profile/login all 200 |
-| 2 | Dashboard | in_progress | 1 | - | - |
-| 3A | Workouts page | pending | 0 | - | - |
+| 2 | Dashboard | verified | 1 | pending | npm run build & tsc exit 0; coordinator re-ran 144-check headless Edge suite — PASS, 0 console errors |
+| 3A | Workouts page | in_progress | 1 | - | - |
 | 3B | Plans page | pending | 0 | - | - |
 | 4A | Nutrition page | pending | 0 | - | - |
 | 4B | Body Metrics page | pending | 0 | - | - |
