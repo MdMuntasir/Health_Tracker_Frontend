@@ -232,12 +232,12 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 3A — Workouts page (`/workouts`)
 
-- [ ] Header: "Workouts" + "Build strength through consistency"; primary action "Log workout".
-- [ ] Two streak stat cards (`GET /workouts/streak`): "Current streak" — "{n}" hero + flame icon tile (orange) + "days" caption; "Longest streak" — "{n}" hero + trophy icon tile (amber) + "personal best" caption. Secondary chips: total workout days, last workout date.
-- [ ] **Workout History** section: "{count} sessions recorded" sub + right-aligned filter chips (This week / This month); session cards sorted date-desc: left category-tinted icon tile, "{Day}, {d Mon}" bold title, meta line "{n} exercises · {first exercise name}" (⚠ no duration/body-part in API — Appendix E), delete via kebab/hover + confirm → `DELETE /workouts/{id}` → refetch workouts + streak.
-- [ ] **Log Workout drawer** (reference layout): Date field (default today); section header "Exercises" + "Add sets, reps, and weight" + "{n} exercises" pill badge; per-exercise group card: "Exercise{n}" label + trash icon, name input, three-up row Sets / Reps / Weight kg (weight placeholder "Optional"); dashed full-width "+ Add exercise" button; footer: Cancel + "Save workout" (✓ icon) → `POST /workouts` → refetch.
-- [ ] **Exercise picker** (shared component, reused by the plan editor): search + category/muscle filters over cached `GET /workouts/exercises`; selecting fills the row.
-- [ ] Empty state ("No workouts yet — log your first session") + skeleton list.
+- [x] Header: "Workouts" + "Build strength through consistency"; primary action "Log workout".
+- [x] Two streak stat cards (`GET /workouts/streak`): "Current streak" — "{n}" hero + flame icon tile (orange) + "days" caption; "Longest streak" — "{n}" hero + trophy icon tile (amber) + "personal best" caption. Secondary chips: total workout days, last workout date.
+- [x] **Workout History** section: "{count} sessions recorded" sub + right-aligned filter chips (This week / This month); session cards sorted date-desc: left category-tinted icon tile, "{Day}, {d Mon}" bold title, meta line "{n} exercises · {first exercise name}" (⚠ no duration/body-part in API — Appendix E), delete via kebab/hover + confirm → `DELETE /workouts/{id}` → refetch workouts + streak.
+- [x] **Log Workout drawer** (reference layout): Date field (default today); section header "Exercises" + "Add sets, reps, and weight" + "{n} exercises" pill badge; per-exercise group card: "Exercise{n}" label + trash icon, name input, three-up row Sets / Reps / Weight kg (weight placeholder "Optional"); dashed full-width "+ Add exercise" button; footer: Cancel + "Save workout" (✓ icon) → `POST /workouts` → refetch.
+- [x] **Exercise picker** (shared component, reused by the plan editor): search + category/muscle filters over cached `GET /workouts/exercises`; selecting fills the row.
+- [x] Empty state ("No workouts yet — log your first session") + skeleton list.
 
 ### 3B — Plans page (`/plans`)
 
