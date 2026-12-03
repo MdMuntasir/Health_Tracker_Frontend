@@ -15,7 +15,7 @@
 | 3A | Workouts page | verified | 1 | b5cfa01 | build & tsc exit 0; coordinator re-ran 63-check headless Edge suite — PASS (log/streak/delete/cache), 0 console errors |
 | 3B | Plans page | verified | 1 | c135397 | build & tsc exit 0; coordinator re-ran 74-check headless Edge suite — PASS (create/edit/delete), 0 console errors |
 | 4A | Nutrition page | verified | 1 | f29263b | build & tsc exit 0; coordinator re-ran 265-check headless Edge suite — PASS (log/delete/water/date), 0 console errors |
-| 4B | Body Metrics page | verified | 2 | pending | build & tsc exit 0; 106-check UI rerun PASS; metric delete disabled per D16 (backend route absent) |
+| 4B | Body Metrics page | verified | 2 | a1f6caf | build & tsc exit 0; 106-check UI rerun PASS; metric delete disabled per D16 (backend route absent) |
 | 5A | Goals page | in_progress | 1 | - | - |
 | 5B | Reminders page | pending | 0 | - | - |
 | 5C | Reports page | pending | 0 | - | - |
