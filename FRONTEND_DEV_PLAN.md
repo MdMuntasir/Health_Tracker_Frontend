@@ -321,12 +321,12 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 5A — Goals page (`/goals`)
 
-- [ ] Header: "Goals" + "Keep your next milestone in sight"; primary "+ New goal".
-- [ ] Intro block: "Your goals" + "A little progress each day adds up." + status pill "{a} active · {r} reached".
-- [ ] **Goal cards** (2-col grid, `GET /goals/progress`): icon tile per type (scale / flame / dumbbell / shoe), "{Type} goal" title + short sub copy; hero "{current} / {target} {unit}"; large % (green at 100%, orange for calories, teal otherwise); colored progress bar; top-right pencil (edit target) + trash (delete with confirm); "Goal reached" sparkle badge + "Keep it going" caption at 100%.
-- [ ] **Create/Edit goal modal**: "Create goal" + "Choose a target that keeps you moving."; Goal type = four selectable tiles (Weight / Calories / Workouts / Steps, icons, tinted selected state); "Target value" input with unit suffix (kg / kcal / sessions / steps); helper "You can edit this target anytime."; footer Cancel + "Create goal" (✓). Edit variant: "Edit target" → `PUT /goals/{id}?target_value=` (**query param, not body**) → refetch.
-- [ ] **"How progress is calculated"** explainer card with copy aligned to the BACKEND (not the reference's "daily total"): Weight and steps use your latest entry · Calories use your logged nutrition total · Workouts use your logged sessions. Include the reference's empty-state copy "No goals yet. Set your first goal."
-- [ ] Empty state + skeleton; handle `current_value: null`.
+- [x] Header: "Goals" + "Keep your next milestone in sight"; primary "+ New goal".
+- [x] Intro block: "Your goals" + "A little progress each day adds up." + status pill "{a} active · {r} reached".
+- [x] **Goal cards** (2-col grid, `GET /goals/progress`): icon tile per type (scale / flame / dumbbell / shoe), "{Type} goal" title + short sub copy; hero "{current} / {target} {unit}"; large % (green at 100%, orange for calories, teal otherwise); colored progress bar; top-right pencil (edit target) + trash (delete with confirm); "Goal reached" sparkle badge + "Keep it going" caption at 100%.
+- [x] **Create/Edit goal modal**: "Create goal" + "Choose a target that keeps you moving."; Goal type = four selectable tiles (Weight / Calories / Workouts / Steps, icons, tinted selected state); "Target value" input with unit suffix (kg / kcal / sessions / steps); helper "You can edit this target anytime."; footer Cancel + "Create goal" (✓). Edit variant: "Edit target" → `PUT /goals/{id}?target_value=` (**query param, not body**) → refetch.
+- [x] **"How progress is calculated"** explainer card with copy aligned to the BACKEND (not the reference's "daily total"): Weight and steps use your latest entry · Calories use your logged nutrition total · Workouts use your logged sessions. Include the reference's empty-state copy "No goals yet. Set your first goal."
+- [x] Empty state + skeleton; handle `current_value: null`.
 
 ### 5B — Reminders page (`/reminders`)
 
