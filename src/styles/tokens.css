@@ -1,0 +1,75 @@
+:root {
+  --color-primary: #0e7c66;
+  --color-primary-dark: #0b5e4f;
+  --color-primary-soft: #e7f1ec;
+  --color-accent-orange: #ea7a1a;
+  --color-accent-blue: #3f82f6;
+  --color-accent-violet: #8b5cf6;
+  --color-accent-green: #22a45d;
+  --color-accent-red: #e05252;
+  --color-surface: #ffffff;
+  --color-canvas: #f2f5f4;
+  --color-line: #e4e9e7;
+  --color-ink: #1f2a33;
+  --color-body: #5b6b75;
+  --color-muted: #8fa0a8;
+  --gradient-ai: linear-gradient(145deg, #0b5e4f 0%, #0e7c66 100%);
+  --shadow-card: 0 1px 2px rgba(18, 48, 40, 0.04), 0 10px 28px -18px rgba(18, 48, 40, 0.22);
+  --sidebar-width: 264px;
+  --header-height: 84px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-canvas);
+  color: var(--color-body);
+  font-family: "Inter Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+::selection {
+  background-color: rgba(14, 124, 102, 0.18);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid rgba(14, 124, 102, 0.55);
+  outline-offset: 2px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+/* Slim, unobtrusive scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cfdad6 transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #cfdad6;
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}

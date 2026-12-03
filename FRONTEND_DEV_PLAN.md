@@ -147,24 +147,24 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Build**
 
-- [ ] Scaffold Vite + React + TS; configure path alias `@/` → `src/`.
-- [ ] Install and configure Tailwind, PostCSS, fonts, and the design tokens from §0.4.
-- [ ] Create `cn()` utility, `formatDate`/`toISODate`/`startOfWeekISO`/`monthISO` helpers.
-- [ ] Build the app shell exactly per §0.4 layout spec: `AppLayout` (sidebar + header + `<Outlet/>`) — brand block ("Health Tracker" + "Small steps, stronger you"), nav with pale-green active pill, "PERSONAL GUIDANCE" section, user block (initials avatar derived from name, email, logout). Per-page header: title + `Wed, 5 Nov · {tagline}` subtitle + page primary action + avatar. Mobile: hamburger → slide-in drawer.
-- [ ] Build all UI primitives listed in §0.4.
-- [ ] Add `react-router` with lazy-loaded route stubs for every route in §0.5 and a `ProtectedRoute` guard.
-- [ ] **Types** in `src/types/api.ts`: `User`, `Workout`, `Exercise`, `WorkoutPlan`, `PlanDay`, `NutritionEntry`, `NutritionSummary`, `Metric`, `Goal`, `GoalProgress`, `Reminder`, `WeeklyReport`, `MonthlyReport`, `ChatMessage`, `ChatHistory`, `AiResult`.
-- [ ] **API client** in `src/lib/api.ts`:
-  - [ ] base URL from `import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000"`.
-  - [ ] `request<T>()` that injects `Authorization: Bearer <token>`, sets JSON headers, parses errors (`detail` string or 422 array), throws typed `ApiError`.
-  - [ ] On `401`: clear token, redirect to `/login`.
-  - [ ] Normalization helpers (`toNum`, `toNumOrNull`, `normalizeNutrition`, `normalizeMetric`, `normalizeGoal`, `normalizeUser`) applied to every response.
-  - [ ] Typed endpoint functions grouped per domain (`authApi`, `workoutApi`, `planApi`, `nutritionApi`, `metricApi`, `goalApi`, `reminderApi`, `reportApi`, `aiApi`).
-- [ ] **Auth**: `AuthProvider` + `useAuth` (token + user in `localStorage` under one key), `login`, `register`, `logout`, `refreshMe`.
-- [ ] **Login** and **Register** pages (email/password/name/height) with Zod validation, inline errors, loading buttons, link between them. No reference screenshot exists for auth — design on-brand per §0.4: centered white card on the cool-gray bg, green brand tile, teal CTAs.
-- [ ] **Profile** page: show name/email/avatar; edit name, avatar URL, height via `PUT /auth/profile`; refetch `GET /auth/me`.
-- [ ] Add `public/_redirects`, `.env.example`, `README.md` (run/build/deploy), favicon + document title.
-- [ ] Query client defaults: `retry: 1`, sensible `staleTime`, global error handling.
+- [x] Scaffold Vite + React + TS; configure path alias `@/` → `src/`.
+- [x] Install and configure Tailwind, PostCSS, fonts, and the design tokens from §0.4.
+- [x] Create `cn()` utility, `formatDate`/`toISODate`/`startOfWeekISO`/`monthISO` helpers.
+- [x] Build the app shell exactly per §0.4 layout spec: `AppLayout` (sidebar + header + `<Outlet/>`) — brand block ("Health Tracker" + "Small steps, stronger you"), nav with pale-green active pill, "PERSONAL GUIDANCE" section, user block (initials avatar derived from name, email, logout). Per-page header: title + `Wed, 5 Nov · {tagline}` subtitle + page primary action + avatar. Mobile: hamburger → slide-in drawer.
+- [x] Build all UI primitives listed in §0.4.
+- [x] Add `react-router` with lazy-loaded route stubs for every route in §0.5 and a `ProtectedRoute` guard.
+- [x] **Types** in `src/types/api.ts`: `User`, `Workout`, `Exercise`, `WorkoutPlan`, `PlanDay`, `NutritionEntry`, `NutritionSummary`, `Metric`, `Goal`, `GoalProgress`, `Reminder`, `WeeklyReport`, `MonthlyReport`, `ChatMessage`, `ChatHistory`, `AiResult`.
+- [x] **API client** in `src/lib/api.ts`:
+  - [x] base URL from `import.meta.env.VITE_API_BASE_URL ?? "http://localhost:8000"`.
+  - [x] `request<T>()` that injects `Authorization: Bearer <token>`, sets JSON headers, parses errors (`detail` string or 422 array), throws typed `ApiError`.
+  - [x] On `401`: clear token, redirect to `/login`.
+  - [x] Normalization helpers (`toNum`, `toNumOrNull`, `normalizeNutrition`, `normalizeMetric`, `normalizeGoal`, `normalizeUser`) applied to every response.
+  - [x] Typed endpoint functions grouped per domain (`authApi`, `workoutApi`, `planApi`, `nutritionApi`, `metricApi`, `goalApi`, `reminderApi`, `reportApi`, `aiApi`).
+- [x] **Auth**: `AuthProvider` + `useAuth` (token + user in `localStorage` under one key), `login`, `register`, `logout`, `refreshMe`.
+- [x] **Login** and **Register** pages (email/password/name/height) with Zod validation, inline errors, loading buttons, link between them. No reference screenshot exists for auth — design on-brand per §0.4: centered white card on the cool-gray bg, green brand tile, teal CTAs.
+- [x] **Profile** page: show name/email/avatar; edit name, avatar URL, height via `PUT /auth/profile`; refetch `GET /auth/me`.
+- [x] Add `public/_redirects`, `.env.example`, `README.md` (run/build/deploy), favicon + document title.
+- [x] Query client defaults: `retry: 1`, sensible `staleTime`, global error handling.
 
 **API used:** `POST /auth/register`, `POST /auth/login`, `GET /auth/me`, `PUT /auth/profile`.
 
@@ -177,10 +177,10 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] User can register, log in, reload the page and stay logged in, edit profile, and log out.
-- [ ] Visiting a protected route while logged out redirects to `/login`; visiting `/login` while logged in redirects to `/`.
-- [ ] The empty shell (sidebar/header) is visually indistinguishable in style from the reference.
-- [ ] `npm run build` succeeds.
+- [x] User can register, log in, reload the page and stay logged in, edit profile, and log out.
+- [x] Visiting a protected route while logged out redirects to `/login`; visiting `/login` while logged in redirects to `/`.
+- [x] The empty shell (sidebar/header) is visually indistinguishable in style from the reference.
+- [x] `npm run build` succeeds.
 
 ---
 

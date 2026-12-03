@@ -3,12 +3,12 @@
 - plan: FRONTEND_DEV_PLAN.md
 - run-state: running
 - current-unit: 1
-- updated: 2026-12-03T00:00:00Z
+- updated: 2026-12-03T00:05:00Z
 - git-checkpoints: on
 
 | Unit | Title | Status | Attempts | Checkpoint | Verified evidence |
 |------|-------|--------|----------|------------|-------------------|
-| 1 | Foundation, Design System & Authentication | pending | 0 | - | - |
+| 1 | Foundation, Design System & Authentication | verified | 1 | pending | npm run build exit 0; tsc --noEmit 0 errors; dist/_redirects exact; live auth register/me/profile/login all 200 |
 | 2 | Dashboard | pending | 0 | - | - |
 | 3A | Workouts page | pending | 0 | - | - |
 | 3B | Plans page | pending | 0 | - | - |

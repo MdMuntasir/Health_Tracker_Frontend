@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-ink;
+  }
+
+  body {
+    @apply text-sm text-body antialiased;
+  }
+}
+
+@layer components {
+  .ai-gradient {
+    background-image: linear-gradient(145deg, #0b5e4f 0%, #0e7c66 100%);
+  }
+
+  .card-surface {
+    @apply rounded-card border border-line bg-surface shadow-soft;
+  }
+
+  .hairline {
+    @apply border-t border-line;
+  }
+}
