@@ -288,13 +288,13 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 4B — Body Metrics page (`/metrics`)
 
-- [ ] Header: "Body Metrics" + "Understand your progress over time"; primary action "Log metrics".
-- [ ] Intro block: "Latest measurements" + "Your most recent health signals at a glance."
-- [ ] **Latest cards** (`GET /metrics/latest`, handle 404): Weight — "{n} kg" hero + "{±x} kg this month" delta + "Latest entry: {d Mon}"; Height — "{n} cm" + "Profile measurement" sub with home icon; BMI — "{n}" + condition badge (Normal / Underweight / Overweight / Obese) + latest-entry caption.
-- [ ] **Progress over time** card: 7D/30D segmented range toggle; metric tabs (Weight / BMI / Sleep / Steps); hero value + delta line ("↓ 1.2 kg from 30 days ago"); teal line chart with dot markers (tab/range switch slices or refetches `GET /metrics`).
+- [x] Header: "Body Metrics" + "Understand your progress over time"; primary action "Log metrics".
+- [x] Intro block: "Latest measurements" + "Your most recent health signals at a glance."
+- [x] **Latest cards** (`GET /metrics/latest`, handle 404): Weight — "{n} kg" hero + "{±x} kg this month" delta + "Latest entry: {d Mon}"; Height — "{n} cm" + "Profile measurement" sub with home icon; BMI — "{n}" + condition badge (Normal / Underweight / Overweight / Obese) + latest-entry caption.
+- [x] **Progress over time** card: 7D/30D segmented range toggle; metric tabs (Weight / BMI / Sleep / Steps); hero value + delta line ("↓ 1.2 kg from 30 days ago"); teal line chart with dot markers (tab/range switch slices or refetches `GET /metrics`).
 - [ ] **History** table: Date / Weight (kg) / BMI / Sleep (h) / Steps / delete (`DELETE /metrics/{id}`), sorted date-desc.
-- [ ] **Log metrics drawer** (reference layout): Date*; side-by-side Weight (kg) + Height (cm, helper "Leave blank to use your profile height."); Sleep hours; Sleep quality segmented control (Poor / Fair / Good / Excellent); Steps; live **"Estimated BMI {n}"** preview card (green tint, activity icon) computed client-side from weight + height; footer Cancel + "Save" (✓) → `POST /metrics` → refetch.
-- [ ] Empty state + skeleton.
+- [x] **Log metrics drawer** (reference layout): Date*; side-by-side Weight (kg) + Height (cm, helper "Leave blank to use your profile height."); Sleep hours; Sleep quality segmented control (Poor / Fair / Good / Excellent); Steps; live **"Estimated BMI {n}"** preview card (green tint, activity icon) computed client-side from weight + height; footer Cancel + "Save" (✓) → `POST /metrics` → refetch.
+- [x] Empty state + skeleton.
 
 **API used:** `POST/GET /nutrition`, `GET /nutrition/summary`, `DELETE /nutrition/{id}`, `POST/GET /metrics`, `GET /metrics/latest`, `DELETE /metrics/{id}`.
 
@@ -308,10 +308,10 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] User can log a meal, see totals/macros update, and delete an entry.
+- [x] User can log a meal, see totals/macros update, and delete an entry.
 - [ ] User can log body metrics, see charts populate, and delete entries.
-- [ ] Charts and donut visually match the reference.
-- [ ] All numeric strings are normalized (no `"650.0"` leaking into UI math).
+- [x] Charts and donut visually match the reference.
+- [x] All numeric strings are normalized (no `"650.0"` leaking into UI math).
 
 ---
 

@@ -16,6 +16,8 @@ export interface ChartTooltipProps {
   title?: string;
   /** Use the payload's `date` (YYYY-MM-DD) as the heading when present. */
   useDateHeading?: boolean;
+  /** Decimal places for the value; defaults to 1 for kg and 0 otherwise. */
+  maximumFractionDigits?: number;
 }
 
 /** Card-styled Recharts tooltip shared by Dashboard charts. */
@@ -26,6 +28,7 @@ export function ChartTooltip({
   suffix,
   title,
   useDateHeading = false,
+  maximumFractionDigits,
 }: ChartTooltipProps) {
   if (!active || !payload || payload.length === 0) return null;
 
@@ -49,7 +52,10 @@ export function ChartTooltip({
             aria-hidden="true"
           />
         ) : null}
-        {formatNumber(Number.isFinite(numeric) ? numeric : 0, suffix === "kg" ? 1 : 0)}
+        {formatNumber(
+          Number.isFinite(numeric) ? numeric : 0,
+          maximumFractionDigits ?? (suffix === "kg" ? 1 : 0),
+        )}
         {suffix ? <span className="font-medium text-body">{suffix}</span> : null}
       </p>
     </div>

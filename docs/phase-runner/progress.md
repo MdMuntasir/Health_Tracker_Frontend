@@ -2,8 +2,10 @@
 
 - plan: FRONTEND_DEV_PLAN.md
 - run-state: running
-- current-unit: 4B
-- updated: 2026-12-03T17:35:00Z
+- current-unit: 5A
+- verification-mode: thorough
+- execution-strategy: sequential
+- updated: 2026-12-03T18:10:00Z
 - git-checkpoints: on
 
 | Unit | Title | Status | Attempts | Checkpoint | Verified evidence |
@@ -13,8 +15,8 @@
 | 3A | Workouts page | verified | 1 | b5cfa01 | build & tsc exit 0; coordinator re-ran 63-check headless Edge suite — PASS (log/streak/delete/cache), 0 console errors |
 | 3B | Plans page | verified | 1 | c135397 | build & tsc exit 0; coordinator re-ran 74-check headless Edge suite — PASS (create/edit/delete), 0 console errors |
 | 4A | Nutrition page | verified | 1 | f29263b | build & tsc exit 0; coordinator re-ran 265-check headless Edge suite — PASS (log/delete/water/date), 0 console errors |
-| 4B | Body Metrics page | in_progress | 1 | - | - |
-| 5A | Goals page | pending | 0 | - | - |
+| 4B | Body Metrics page | verified | 2 | pending | build & tsc exit 0; 106-check UI rerun PASS; metric delete disabled per D16 (backend route absent) |
+| 5A | Goals page | in_progress | 1 | - | - |
 | 5B | Reminders page | pending | 0 | - | - |
 | 5C | Reports page | pending | 0 | - | - |
 | 6A | AI Planner | pending | 0 | - | - |
@@ -25,8 +27,11 @@
 
 - [ ] Unit 1 — Empty shell (sidebar/header) visually indistinguishable in style from the reference images.
 - [ ] All units — Reference-image fidelity: spacing, colors, chart styling, drawers/modals.
+- [ ] Unit 4B — Metric deletion pending backend support: deployed API has no `DELETE /metrics/{id}` (D16). UI affordance removed; re-enable when the route ships.
 
 ## Assumptions & deviations
 
 | Unit | Kind (assumption / deviation / upstream-fix) | Note |
 |------|---------------------------------------------|------|
+| 4B | deviation | Metric delete UI removed because the deployed backend has no `DELETE /metrics/{id}`; logging/charting unaffected (D16). |
+| 4B | upstream-fix | Add and deploy `DELETE /metrics/{id}` on the backend, then re-enable the action and rerun the delete flow. |
