@@ -17,7 +17,7 @@
 | 4A | Nutrition page | verified | 1 | f29263b | build & tsc exit 0; coordinator re-ran 265-check headless Edge suite — PASS (log/delete/water/date), 0 console errors |
 | 4B | Body Metrics page | verified | 2 | a1f6caf | build & tsc exit 0; 106-check UI rerun PASS; metric delete disabled per D16 (backend route absent) |
 | 5A | Goals page | verified | 1 | 56551d4 | build & tsc exit 0; coordinator re-ran 141-check headless Edge suite — PASS (create/edit/delete, query-param update), 0 console errors |
-| 5B | Reminders page | verified | 1 | pending | build & tsc exit 0; 82/82 UI + 19/19 notification scheduler rerun PASS, 0 console errors |
+| 5B | Reminders page | verified | 1 | 606e39d | build & tsc exit 0; 82/82 UI + 19/19 notification scheduler rerun PASS, 0 console errors |
 | 5C | Reports page | in_progress | 1 | - | - |
 | 6A | AI Planner | pending | 0 | - | - |
 | 6B | AI Coach chat | pending | 0 | - | - |
