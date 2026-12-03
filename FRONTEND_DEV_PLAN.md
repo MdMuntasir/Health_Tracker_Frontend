@@ -341,15 +341,15 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 5C — Reports page (`/reports`)
 
-- [ ] Header: "Reports" + "See the bigger picture"; header-right "Export PDF" button (download icon).
-- [ ] Toolbar: Weekly/Monthly segmented toggle + ‹ › arrow buttons + center pill "Week of {d Mon} – {d Mon yyyy}" / "{MMMM yyyy}".
-- [ ] **Six stat cards** with trend badges: Avg Calories ("{n} kcal"), Workouts Completed ("{n}"), Total Workouts ("{n}"), Avg Sleep ("{n} h"), Avg Steps ("{n}"), Avg Weight ("{n} kg"); "↑ {x}% vs prior"-style badges computed client-side by also fetching the **previous** period (Appendix E); direction colors sensible (weight-down = green).
-- [ ] **Calories per day** card: orange rounded bars Mon–Sun + dashed target line at the calorie goal + "Goal {n} kcal" badge + legend (Calories / Target). Data: per-day totals via `GET /nutrition?date=` for each day of the range (parallel calls).
-- [ ] **Steps and Sleep** card: blue bars (steps) + violet line (sleep, secondary axis) combo chart, legend, footnote "Average {n} steps and {n} hours of sleep".
-- [ ] **Workout completion** card: "{pct}%" hero + "You completed {n} of {m} planned sessions"; seven day circles Mon–Sun (✓ = logged workout, – = planned rest / missed) computed from plan days vs logged workouts (Appendix E); hide the card when no plan covers the period.
-- [ ] **Branded report preview** card mimicking the PDF: green logo tile + "HEALTH TRACKER" micro-label + "Weekly Health Report" title + "Week of … · Prepared for {name}"; stats row; "This week's reflection" short paragraph; "Export preview" affordance; dashed "No data for this period — New accounts will see this hint until enough entries are recorded." hint when the range is empty.
-- [ ] **Export PDF** → authenticated `fetch('/reports/export?...')` → `blob()` → download; parse `Content-Disposition` filename; success toast "Report downloaded — Weekly health report is ready."; handle 400/422 with clear messages.
-- [ ] Empty/zero states when the range has no data.
+- [x] Header: "Reports" + "See the bigger picture"; header-right "Export PDF" button (download icon).
+- [x] Toolbar: Weekly/Monthly segmented toggle + ‹ › arrow buttons + center pill "Week of {d Mon} – {d Mon yyyy}" / "{MMMM yyyy}".
+- [x] **Six stat cards** with trend badges: Avg Calories ("{n} kcal"), Workouts Completed ("{n}"), Total Workouts ("{n}"), Avg Sleep ("{n} h"), Avg Steps ("{n}"), Avg Weight ("{n} kg"); "↑ {x}% vs prior"-style badges computed client-side by also fetching the **previous** period (Appendix E); direction colors sensible (weight-down = green).
+- [x] **Calories per day** card: orange rounded bars Mon–Sun + dashed target line at the calorie goal + "Goal {n} kcal" badge + legend (Calories / Target). Data: per-day totals via `GET /nutrition?date=` for each day of the range (parallel calls).
+- [x] **Steps and Sleep** card: blue bars (steps) + violet line (sleep, secondary axis) combo chart, legend, footnote "Average {n} steps and {n} hours of sleep".
+- [x] **Workout completion** card: "{pct}%" hero + "You completed {n} of {m} planned sessions"; seven day circles Mon–Sun (✓ = logged workout, – = planned rest / missed) computed from plan days vs logged workouts (Appendix E); hide the card when no plan covers the period.
+- [x] **Branded report preview** card mimicking the PDF: green logo tile + "HEALTH TRACKER" micro-label + "Weekly Health Report" title + "Week of … · Prepared for {name}"; stats row; "This week's reflection" short paragraph; "Export preview" affordance; dashed "No data for this period — New accounts will see this hint until enough entries are recorded." hint when the range is empty.
+- [x] **Export PDF** → authenticated `fetch('/reports/export?...')` → `blob()` → download; parse `Content-Disposition` filename; success toast "Report downloaded — Weekly health report is ready."; handle 400/422 with clear messages.
+- [x] Empty/zero states when the range has no data.
 
 **API used:** `GET/POST/PUT/DELETE /goals`, `GET /goals/progress`, `GET/POST/PUT/DELETE /reminders`, `GET /reports/weekly`, `GET /reports/monthly`, `GET /reports/export`.
 
@@ -363,10 +363,10 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] Goals can be created, retargeted (via query param), and deleted; progress renders correctly for all four types.
-- [ ] Reminders can be created/edited/toggled/deleted; in-app notification fires at the set time while the app is open.
-- [ ] Weekly and monthly reports load and the PDF downloads successfully.
-- [ ] Every mutation toasts + refetches.
+- [x] Goals can be created, retargeted (via query param), and deleted; progress renders correctly for all four types.
+- [x] Reminders can be created/edited/toggled/deleted; in-app notification fires at the set time while the app is open.
+- [x] Weekly and monthly reports load and the PDF downloads successfully.
+- [x] Every mutation toasts + refetches.
 
 ---
 
