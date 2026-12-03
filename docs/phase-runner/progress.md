@@ -2,10 +2,10 @@
 
 - plan: FRONTEND_DEV_PLAN.md
 - run-state: running
-- current-unit: 5B
+- current-unit: 5C
 - verification-mode: thorough
 - execution-strategy: sequential
-- updated: 2026-12-03T18:35:00Z
+- updated: 2026-12-03T19:15:00Z
 - git-checkpoints: on
 
 | Unit | Title | Status | Attempts | Checkpoint | Verified evidence |
@@ -17,8 +17,8 @@
 | 4A | Nutrition page | verified | 1 | f29263b | build & tsc exit 0; coordinator re-ran 265-check headless Edge suite — PASS (log/delete/water/date), 0 console errors |
 | 4B | Body Metrics page | verified | 2 | a1f6caf | build & tsc exit 0; 106-check UI rerun PASS; metric delete disabled per D16 (backend route absent) |
 | 5A | Goals page | verified | 1 | 56551d4 | build & tsc exit 0; coordinator re-ran 141-check headless Edge suite — PASS (create/edit/delete, query-param update), 0 console errors |
-| 5B | Reminders page | in_progress | 1 | - | - |
-| 5C | Reports page | pending | 0 | - | - |
+| 5B | Reminders page | verified | 1 | pending | build & tsc exit 0; 82/82 UI + 19/19 notification scheduler rerun PASS, 0 console errors |
+| 5C | Reports page | in_progress | 1 | - | - |
 | 6A | AI Planner | pending | 0 | - | - |
 | 6B | AI Coach chat | pending | 0 | - | - |
 | 7 | Polish, QA & Cloudflare Deployment | pending | 0 | - | - |

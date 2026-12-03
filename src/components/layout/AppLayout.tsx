@@ -7,12 +7,17 @@ import { Avatar } from "@/components/ui/Avatar";
 import { Sidebar } from "@/components/layout/Sidebar";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { PageActionsProvider, PageActionsSlot } from "@/components/layout/PageActions";
+import { useReminderNotifications } from "@/hooks/useReminders";
 
 export function AppLayout() {
   const { user } = useAuth();
   const location = useLocation();
   const meta = getPageMeta(location.pathname);
   const [mobileOpen, setMobileOpen] = useState(false);
+
+  // Reminders are client-scheduled only (the backend sends nothing). This runs
+  // while any authenticated page is open and persists fired occurrences.
+  useReminderNotifications();
 
   return (
     <PageActionsProvider>

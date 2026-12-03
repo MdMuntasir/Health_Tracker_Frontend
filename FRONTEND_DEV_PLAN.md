@@ -330,14 +330,14 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 5B — Reminders page (`/reminders`)
 
-- [ ] Header: "Reminders" + "Stay gently on track"; primary action "New reminder".
-- [ ] Intro block: "Your reminders" + "Simple nudges for the habits that matter."
-- [ ] Filter chips with counts: "All {n}" / "Active {n}" / "Inactive {n}" (client-side filter; optionally `GET /reminders?is_active=`).
-- [ ] **Reminder cards**: left type-tinted icon tile (water=blue, nutrition=teal, sleep=violet, workout=orange, other=slate); title (600) + description muted; right: iOS toggle (`PUT /reminders/{id}` `{is_active}`) + pencil edit; chip row: clock chip ("Today, 6:30 PM" or "Every day, 12:30 PM") + recurrence chip (Daily / Weekly / Weekdays); orange "Due {x} ago" badge when overdue; inactive cards dimmed.
-- [ ] **New/Edit reminder drawer** (reference layout): Title; Type select (Workout / Water / Nutrition / Sleep / Custom); Message (optional); side-by-side Date + Time pickers; tinted "Recurring" toggle row ("Repeat this reminder automatically"); "Recurrence pattern" select (Daily / Weekly / Weekdays / Custom) shown when recurring; tinted "Active" toggle row ("Show this reminder in your day"); footer Cancel + "Save reminder" (✓).
-- [ ] Store `remind_at` as local ISO `YYYY-MM-DDTHH:mm`; render friendly chips.
-- [ ] **Client-side scheduling:** request Notification permission on demand; while the app is open, check `remind_at` + recurrence on an interval and fire browser notifications (backend sends nothing — document this in the UI).
-- [ ] Delete with confirm → `DELETE /reminders/{id}`; empty state + skeleton.
+- [x] Header: "Reminders" + "Stay gently on track"; primary action "New reminder".
+- [x] Intro block: "Your reminders" + "Simple nudges for the habits that matter."
+- [x] Filter chips with counts: "All {n}" / "Active {n}" / "Inactive {n}" (client-side filter; optionally `GET /reminders?is_active=`).
+- [x] **Reminder cards**: left type-tinted icon tile (water=blue, nutrition=teal, sleep=violet, workout=orange, other=slate); title (600) + description muted; right: iOS toggle (`PUT /reminders/{id}` `{is_active}`) + pencil edit; chip row: clock chip ("Today, 6:30 PM" or "Every day, 12:30 PM") + recurrence chip (Daily / Weekly / Weekdays); orange "Due {x} ago" badge when overdue; inactive cards dimmed.
+- [x] **New/Edit reminder drawer** (reference layout): Title; Type select (Workout / Water / Nutrition / Sleep / Custom); Message (optional); side-by-side Date + Time pickers; tinted "Recurring" toggle row ("Repeat this reminder automatically"); "Recurrence pattern" select (Daily / Weekly / Weekdays / Custom) shown when recurring; tinted "Active" toggle row ("Show this reminder in your day"); footer Cancel + "Save reminder" (✓).
+- [x] Store `remind_at` as local ISO `YYYY-MM-DDTHH:mm`; render friendly chips.
+- [x] **Client-side scheduling:** request Notification permission on demand; while the app is open, check `remind_at` + recurrence on an interval and fire browser notifications (backend sends nothing — document this in the UI).
+- [x] Delete with confirm → `DELETE /reminders/{id}`; empty state + skeleton.
 
 ### 5C — Reports page (`/reports`)
 
