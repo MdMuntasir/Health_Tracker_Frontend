@@ -241,15 +241,15 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 3B — Plans page (`/plans`)
 
-- [ ] Header: "Workout Plans" + "Plan your week with intention"; primary "+ New plan"; avatar.
-- [ ] Intro block: "Your weekly plans" + "Keep your training simple, structured, and consistent." + "{n} saved plans" pill badge.
-- [ ] Two-column layout (stacks on mobile):
-  - [ ] **Saved plans** column with "Manage" link; plan cards: name (600), "Starts Mon, {d Mon}" or "No week start set", meta row "{d} days · {n} exercises" with calendar icon, **day strip** of 7 small rounded bars — colored (green/blue/orange) for days with exercises, muted for rest days; kebab menu (Edit / Delete with confirm → `DELETE /workouts/plans/{id}`).
-  - [ ] Dashed promo card: sparkle icon tile, "Need a fresh routine?" + "Ask AI Planner to build one for you." + "Create with AI ↗" link → `/ai/planner`.
-  - [ ] **Builder/edit surface** (route or panel): plan name + week-start inputs; "Weekly schedule" heading + "Tap a day to shape your week" sub; seven day columns (Mon–Sun) each listing exercise chips ("{name}", "{sets} × {reps} · {weight} kg", ✕ to remove) plus a dashed "+ Add exercise" chip; empty day = rest-day styling.
-- [ ] **Add exercise modal**: title "Add exercise" + "Adding to {Day}"; library search; result rows: name, "{muscle_group} · {equipment}" sub, category badge (Strength / Core / Cardio); Sets / Reps / Weight fields; full-width primary "Add to {Day}".
-- [ ] Save → `POST /workouts/plans` (create) or `PUT /workouts/plans/{id}` (edit); footer note "Rest days are part of the plan, not a pause from it." + "Last saved {relative time}" indicator after save.
-- [ ] Empty state + skeleton.
+- [x] Header: "Workout Plans" + "Plan your week with intention"; primary "+ New plan"; avatar.
+- [x] Intro block: "Your weekly plans" + "Keep your training simple, structured, and consistent." + "{n} saved plans" pill badge.
+- [x] Two-column layout (stacks on mobile):
+  - [x] **Saved plans** column with "Manage" link; plan cards: name (600), "Starts Mon, {d Mon}" or "No week start set", meta row "{d} days · {n} exercises" with calendar icon, **day strip** of 7 small rounded bars — colored (green/blue/orange) for days with exercises, muted for rest days; kebab menu (Edit / Delete with confirm → `DELETE /workouts/plans/{id}`).
+  - [x] Dashed promo card: sparkle icon tile, "Need a fresh routine?" + "Ask AI Planner to build one for you." + "Create with AI ↗" link → `/ai/planner`.
+  - [x] **Builder/edit surface** (route or panel): plan name + week-start inputs; "Weekly schedule" heading + "Tap a day to shape your week" sub; seven day columns (Mon–Sun) each listing exercise chips ("{name}", "{sets} × {reps} · {weight} kg", ✕ to remove) plus a dashed "+ Add exercise" chip; empty day = rest-day styling.
+- [x] **Add exercise modal**: title "Add exercise" + "Adding to {Day}"; library search; result rows: name, "{muscle_group} · {equipment}" sub, category badge (Strength / Core / Cardio); Sets / Reps / Weight fields; full-width primary "Add to {Day}".
+- [x] Save → `POST /workouts/plans` (create) or `PUT /workouts/plans/{id}` (edit); footer note "Rest days are part of the plan, not a pause from it." + "Last saved {relative time}" indicator after save.
+- [x] Empty state + skeleton.
 
 **API used:** `GET /workouts/exercises`, `GET /workouts`, `POST /workouts`, `GET /workouts/{id}`, `DELETE /workouts/{id}`, `GET /workouts/streak`, `GET/POST/PUT/DELETE /workouts/plans`.
 
@@ -263,10 +263,10 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] A user can log a workout, see it in history, and see the streak update.
-- [ ] A user can create, edit, and delete a weekly plan with multiple days/exercises.
-- [ ] Exercise picker is fast and searchable; forms validate (positive sets/reps).
-- [ ] All mutations toast + refetch.
+- [x] A user can log a workout, see it in history, and see the streak update.
+- [x] A user can create, edit, and delete a weekly plan with multiple days/exercises.
+- [x] Exercise picker is fast and searchable; forms validate (positive sets/reps).
+- [x] All mutations toast + refetch.
 
 ---
 

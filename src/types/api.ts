@@ -80,10 +80,15 @@ export interface WorkoutPlan {
   days: PlanDay[];
 }
 
+export interface WorkoutPlanDayPayload {
+  day_of_week: string;
+  exercises: ExerciseInput[];
+}
+
 export interface WorkoutPlanPayload {
   name: string;
   week_start?: string;
-  days: PlanDay[];
+  days: WorkoutPlanDayPayload[];
 }
 
 export interface StreakStats {
