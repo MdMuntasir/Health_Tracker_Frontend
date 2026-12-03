@@ -276,15 +276,15 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 4A — Nutrition page (`/nutrition`)
 
-- [ ] Header: "Nutrition" + "Fuel your best day"; primary action "Log meal".
-- [ ] Intro block: "Daily nutrition" + "A clear view of what is powering you today."
-- [ ] Date selector (default today) driving all queries.
-- [ ] **Summary cards** (`GET /nutrition/summary?date=`): Calories — hero value + orange ring with %, "of {goal} kcal" sub; Protein — "{n} g" hero + "of {goal} g goal" sub + teal bar + icon tile; Carbs — green bar; Fat — violet bar; Water — blue card with ml total.
-- [ ] **Macro split** card: donut (teal protein / green carbs / violet fat) + legend with percentages + one-line tip paragraph (e.g. "You're close to your protein goal…").
-- [ ] **Today's Entries** card: title + "Everything logged for {Day, d Mon}"; table columns "Time or label" / Calories / Protein / Carbs / Fat / Water / delete; rows with icon tile + label. ⚠ API has no label or timestamp (Appendix E): render generic labels ("Entry 1…n") or a local non-persisted label input — never fabricate times.
-- [ ] **Log meal drawer** (reference layout): Date; "Entry label" input (local only); side-by-side "Calories" (kcal suffix) + "Water" (ml, optional); tinted hint row "For water only, leave macros at 0."; three-up Protein / Carbs / Fat (g suffixes); footer Cancel + "Save entry" (✓) → `POST /nutrition` → refetch entries + summary.
-- [ ] Water quick-add "+ 250 ml" (creates a water-only entry).
-- [ ] Empty state + skeleton.
+- [x] Header: "Nutrition" + "Fuel your best day"; primary action "Log meal".
+- [x] Intro block: "Daily nutrition" + "A clear view of what is powering you today."
+- [x] Date selector (default today) driving all queries.
+- [x] **Summary cards** (`GET /nutrition/summary?date=`): Calories — hero value + orange ring with %, "of {goal} kcal" sub; Protein — "{n} g" hero + "of {goal} g goal" sub + teal bar + icon tile; Carbs — green bar; Fat — violet bar; Water — blue card with ml total.
+- [x] **Macro split** card: donut (teal protein / green carbs / violet fat) + legend with percentages + one-line tip paragraph (e.g. "You're close to your protein goal…").
+- [x] **Today's Entries** card: title + "Everything logged for {Day, d Mon}"; table columns "Time or label" / Calories / Protein / Carbs / Fat / Water / delete; rows with icon tile + label. ⚠ API has no label or timestamp (Appendix E): render generic labels ("Entry 1…n") or a local non-persisted label input — never fabricate times.
+- [x] **Log meal drawer** (reference layout): Date; "Entry label" input (local only); side-by-side "Calories" (kcal suffix) + "Water" (ml, optional); tinted hint row "For water only, leave macros at 0."; three-up Protein / Carbs / Fat (g suffixes); footer Cancel + "Save entry" (✓) → `POST /nutrition` → refetch entries + summary.
+- [x] Water quick-add "+ 250 ml" (creates a water-only entry).
+- [x] Empty state + skeleton.
 
 ### 4B — Body Metrics page (`/metrics`)
 
