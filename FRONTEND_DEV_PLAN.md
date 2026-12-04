@@ -387,14 +387,14 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 6B — AI Coach chat (`/ai/coach`)
 
-- [ ] Persist `conversation_id` in `localStorage` (pattern `^[A-Za-z0-9_-]+$`, 1–64 chars); default to a generated id like `chat-<timestamp>`.
-- [ ] On mount: `GET /ai/chat?conversation_id=&limit=100` → render history (oldest → newest).
-- [ ] Message list with user/assistant bubbles, timestamps, markdown for assistant, typing indicator.
-- [ ] Send: append optimistic user message → `POST /ai/chat` `{ message, conversation_id }` → append `result` → refetch/scroll. Disable double-submit; 30s timeout.
-- [ ] **New chat**: generate a fresh conversation id (or `DELETE /ai/chat?conversation_id=` then reuse) and clear the view.
-- [ ] **Clear chat**: `DELETE /ai/chat?conversation_id=` with confirm.
-- [ ] Handle brand-new conversation (`messages: []`, `summary: ""`, `updated_at: null`) without error.
-- [ ] Sidebar/quick actions linking to planner; matches reference AI cards.
+- [x] Persist `conversation_id` in `localStorage` (pattern `^[A-Za-z0-9_-]+$`, 1–64 chars); default to a generated id like `chat-<timestamp>`.
+- [x] On mount: `GET /ai/chat?conversation_id=&limit=100` → render history (oldest → newest).
+- [x] Message list with user/assistant bubbles, timestamps, markdown for assistant, typing indicator.
+- [x] Send: append optimistic user message → `POST /ai/chat` `{ message, conversation_id }` → append `result` → refetch/scroll. Disable double-submit; 30s timeout.
+- [x] **New chat**: generate a fresh conversation id (or `DELETE /ai/chat?conversation_id=` then reuse) and clear the view.
+- [x] **Clear chat**: `DELETE /ai/chat?conversation_id=` with confirm.
+- [x] Handle brand-new conversation (`messages: []`, `summary: ""`, `updated_at: null`) without error.
+- [x] Sidebar/quick actions linking to planner; matches reference AI cards.
 
 **API used:** `POST /ai/workout`, `POST /ai/diet`, `POST /ai/insights`, `POST/GET/DELETE /ai/chat`.
 
@@ -409,9 +409,9 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Done when**
 
-- [ ] All three generators produce rendered markdown with proper loading/error handling.
-- [ ] Chat history survives reload; sending works; new chat and clear chat work.
-- [ ] Invalid insights date is blocked client-side.
+- [x] All three generators produce rendered markdown with proper loading/error handling.
+- [x] Chat history survives reload; sending works; new chat and clear chat work.
+- [x] Invalid insights date is blocked client-side.
 
 ---
 
