@@ -46,4 +46,4 @@
 | 7 | assumption | `403` is treated as an auth failure alongside `401` (backend has no roles; missing bearer header may return either; deployed API actually returned 401). |
 | 7 | deviation | Dashboard Weight Trend chart now fills its stretched card (removes the reference's large white gap); recorded for user visual review. Plan day columns stack vertically below `sm`. |
 | 7 | upstream-fix | `BACKEND_API_SNAPSHOT.md` documents a missing bearer header as 403; the deployed API returns 401. Frontend handles both; snapshot should be corrected. |
-| 7 | upstream-fix | Post-run deployment fix: removed the optional `wrangler.toml` (commit pending) — Cloudflare Pages stops injecting dashboard env vars when a Pages `wrangler.toml` exists, which baked `http://localhost:8000` into the deployed bundle. README now warns against re-adding it. |
+| 7 | upstream-fix | Post-run deployment fix: removed the optional `wrangler.toml` (commit 67c7fb6) — Cloudflare Pages stops injecting dashboard env vars when a Pages `wrangler.toml` exists, which baked `http://localhost:8000` into the deployed bundle. README now warns against re-adding it. |
