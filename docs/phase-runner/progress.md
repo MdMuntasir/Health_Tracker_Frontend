@@ -1,12 +1,11 @@
 # Phase Runner — Progress Ledger
 
 - plan: FRONTEND_DEV_PLAN.md
-- run-state: paused
-- current-unit: 5C (verified; next: 6A)
+- run-state: running
+- current-unit: 6B
 - verification-mode: thorough
 - execution-strategy: sequential
-- updated: 2026-12-03T20:45:00Z
-- stop-reason: user requested stop after Unit 5C; Phase 5 is complete, Phase 6/7 not started.
+- updated: 2026-12-04T14:55:00Z
 - git-checkpoints: on
 
 | Unit | Title | Status | Attempts | Checkpoint | Verified evidence |
@@ -20,7 +19,7 @@
 | 5A | Goals page | verified | 1 | 56551d4 | build & tsc exit 0; coordinator re-ran 141-check headless Edge suite — PASS (create/edit/delete, query-param update), 0 console errors |
 | 5B | Reminders page | verified | 1 | 606e39d | build & tsc exit 0; 82/82 UI + 19/19 notification scheduler rerun PASS, 0 console errors |
 | 5C | Reports page | verified | 1 | 903683f | build & tsc exit 0; coordinator re-ran 108/108 headless Edge suite — PASS (weekly/monthly/export), 0 unexpected errors |
-| 6A | AI Planner | pending | 0 | - | - |
+| 6A | AI Planner | verified | 1 | pending | build & tsc exit 0; coordinator re-ran 67/67 headless Edge suite — PASS (workout/diet/insights, timeout/500, responsive), 0 normal console errors |
 | 6B | AI Coach chat | pending | 0 | - | - |
 | 7 | Polish, QA & Cloudflare Deployment | pending | 0 | - | - |
 
@@ -28,6 +27,7 @@
 
 - [ ] Unit 1 — Empty shell (sidebar/header) visually indistinguishable in style from the reference images.
 - [ ] All units — Reference-image fidelity: spacing, colors, chart styling, drawers/modals.
+- [ ] Unit 6A — AI Planner visual sign-off (no reference screenshot; extends §0.4 design language).
 - [ ] Unit 4B — Metric deletion pending backend support: deployed API has no `DELETE /metrics/{id}` (D16). UI affordance removed; re-enable when the route ships.
 
 ## Assumptions & deviations

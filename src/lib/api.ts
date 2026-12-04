@@ -48,6 +48,13 @@ export const API_BASE_URL = rawBaseUrl.replace(/\/+$/, "");
 
 const DEFAULT_TIMEOUT_MS = 30_000;
 
+/**
+ * AI generation is slow: the provider may sleep up to ~8s while retrying a rate
+ * limit on top of normal model latency. All `/ai` calls get an explicit 30s
+ * budget (the plan's required timeout) instead of relying on the generic default.
+ */
+export const AI_TIMEOUT_MS = 30_000;
+
 /* -------------------------------------------------------------------------- */
 /* Errors                                                                      */
 /* -------------------------------------------------------------------------- */
@@ -774,20 +781,47 @@ export const reportApi = {
 
 export const aiApi = {
   workout: async (payload: WorkoutAiPayload): Promise<AiResult> =>
-    normalizeAiResult(await request<unknown>("/ai/workout", { method: "POST", body: payload })),
+    normalizeAiResult(
+      await request<unknown>("/ai/workout", {
+        method: "POST",
+        body: payload,
+        timeoutMs: AI_TIMEOUT_MS,
+      }),
+    ),
 
   diet: async (payload: DietAiPayload): Promise<AiResult> =>
-    normalizeAiResult(await request<unknown>("/ai/diet", { method: "POST", body: payload })),
+    normalizeAiResult(
+      await request<unknown>("/ai/diet", {
+        method: "POST",
+        body: payload,
+        timeoutMs: AI_TIMEOUT_MS,
+      }),
+    ),
 
   insights: async (payload: InsightsAiPayload): Promise<AiResult> =>
-    normalizeAiResult(await request<unknown>("/ai/insights", { method: "POST", body: payload })),
+    normalizeAiResult(
+      await request<unknown>("/ai/insights", {
+        method: "POST",
+        body: payload,
+        timeoutMs: AI_TIMEOUT_MS,
+      }),
+    ),
 
   chatSend: async (payload: ChatSendPayload): Promise<ChatSendResult> =>
-    normalizeChatSendResult(await request<unknown>("/ai/chat", { method: "POST", body: payload })),
+    normalizeChatSendResult(
+      await request<unknown>("/ai/chat", {
+        method: "POST",
+        body: payload,
+        timeoutMs: AI_TIMEOUT_MS,
+      }),
+    ),
 
   chatHistory: async (conversationId: string, limit = 100): Promise<ChatHistory> =>
     normalizeChatHistory(
-      await request<unknown>("/ai/chat", { query: { conversation_id: conversationId, limit } }),
+      await request<unknown>("/ai/chat", {
+        query: { conversation_id: conversationId, limit },
+        timeoutMs: AI_TIMEOUT_MS,
+      }),
     ),
 
   chatClear: async (conversationId: string): Promise<ChatDeleteResult> => {

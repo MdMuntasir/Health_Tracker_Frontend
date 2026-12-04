@@ -378,12 +378,12 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 ### 6A — AI Planner (`/ai/planner`)
 
-- [ ] Tabbed UI: **Workout Plan**, **Diet Plan**, **Weekly Insights**.
-- [ ] Workout form: goal, fitness_level, recent_activity (all required) → `POST /ai/workout` → render markdown result.
-- [ ] Diet form: calorie_goal, protein_g, carbs_g, fat_g → `POST /ai/diet` → render markdown. Prefill from goals/nutrition where sensible.
-- [ ] Insights form: week_start_date (validate `YYYY-MM-DD` **client-side** — backend 500s on bad format) → `POST /ai/insights` → render markdown.
-- [ ] Result panel: markdown rendering, copy-to-clipboard, regenerate, and a "Save as plan" affordance for workout results (optional: parse or let user copy into plan editor).
-- [ ] Loading states with 30s timeout, disabled submit, friendly error on `500`.
+- [x] Tabbed UI: **Workout Plan**, **Diet Plan**, **Weekly Insights**.
+- [x] Workout form: goal, fitness_level, recent_activity (all required) → `POST /ai/workout` → render markdown result.
+- [x] Diet form: calorie_goal, protein_g, carbs_g, fat_g → `POST /ai/diet` → render markdown. Prefill from goals/nutrition where sensible.
+- [x] Insights form: week_start_date (validate `YYYY-MM-DD` **client-side** — backend 500s on bad format) → `POST /ai/insights` → render markdown.
+- [x] Result panel: markdown rendering, copy-to-clipboard, regenerate, and a "Save as plan" affordance for workout results (optional: parse or let user copy into plan editor).
+- [x] Loading states with 30s timeout, disabled submit, friendly error on `500`.
 
 ### 6B — AI Coach chat (`/ai/coach`)
 
