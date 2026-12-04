@@ -421,31 +421,31 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 
 **Build**
 
-- [ ] Responsive audit: sidebar → mobile drawer, tables → stacked cards, charts resize, drawers full-width on mobile.
-- [ ] Loading skeletons everywhere; consistent empty states with helpful CTAs.
-- [ ] Error boundary + global query error handling; retry buttons.
-- [ ] Toast coverage for every mutation (create/update/delete/export/AI).
-- [ ] Accessibility: focus rings, labels tied to inputs, keyboard-accessible modals/drawers (Esc to close, focus trap), `aria-*` on progress bars.
-- [ ] Performance: lazy-load routes, memoize chart data, tune `staleTime`, prefetch exercise library, avoid layout shift.
-- [ ] Meta: title, description, OG tags, favicon, `theme-color`, 404 page.
-- [ ] Add `.env.example` with `VITE_API_BASE_URL`; document Pages env var.
-- [ ] Add `public/_redirects` (verify) and optional `wrangler.toml` for Pages.
-- [ ] **QA pass** against the full endpoint matrix below.
-- [ ] Final visual QA side-by-side with each reference image; fix spacing/color/radius mismatches.
-- [ ] Update `README.md` with setup, scripts, env, and deploy steps.
+- [x] Responsive audit: sidebar → mobile drawer, tables → stacked cards, charts resize, drawers full-width on mobile.
+- [x] Loading skeletons everywhere; consistent empty states with helpful CTAs.
+- [x] Error boundary + global query error handling; retry buttons.
+- [x] Toast coverage for every mutation (create/update/delete/export/AI).
+- [x] Accessibility: focus rings, labels tied to inputs, keyboard-accessible modals/drawers (Esc to close, focus trap), `aria-*` on progress bars.
+- [x] Performance: lazy-load routes, memoize chart data, tune `staleTime`, prefetch exercise library, avoid layout shift.
+- [x] Meta: title, description, OG tags, favicon, `theme-color`, 404 page.
+- [x] Add `.env.example` with `VITE_API_BASE_URL`; document Pages env var.
+- [x] Add `public/_redirects` (verify) and optional `wrangler.toml` for Pages.
+- [x] **QA pass** against the full endpoint matrix below.
+- [x] Final visual QA side-by-side with each reference image; fix spacing/color/radius mismatches.
+- [x] Update `README.md` with setup, scripts, env, and deploy steps.
 
 **QA checklist (must pass)**
 
-- [ ] Auth: register, login, me, profile update, 401 redirect, 403 handling.
-- [ ] Workouts: streak, log, list, get, delete, exercise filters.
-- [ ] Plans: create/list/get/update/delete with multi-day schedules.
-- [ ] Nutrition: log, list by date, summary, delete; numeric normalization.
-- [ ] Metrics: log, list, latest (incl. 404 empty), delete; BMI optional.
-- [ ] Goals: create/list/progress/update-via-query-param/delete.
-- [ ] Reminders: create/list(filter)/get/update/toggle/delete; notification scheduling.
-- [ ] Reports: weekly, monthly, PDF export download.
-- [ ] AI: workout, diet, insights (date validation), chat send/history/clear.
-- [ ] Cross-cutting: loading/empty/error states, mobile layout, build passes.
+- [x] Auth: register, login, me, profile update, 401 redirect, 403 handling.
+- [x] Workouts: streak, log, list, get, delete, exercise filters.
+- [x] Plans: create/list/get/update/delete with multi-day schedules.
+- [x] Nutrition: log, list by date, summary, delete; numeric normalization.
+- [ ] Metrics: log, list, latest (incl. 404 empty), delete; BMI optional. (Delete remains unsupported by the deployed API — D16; the UI omits the affordance and this item stays pending backend support.)
+- [x] Goals: create/list/progress/update-via-query-param/delete.
+- [x] Reminders: create/list(filter)/get/update/toggle/delete; notification scheduling.
+- [x] Reports: weekly, monthly, PDF export download.
+- [x] AI: workout, diet, insights (date validation), chat send/history/clear.
+- [x] Cross-cutting: loading/empty/error states, mobile layout, build passes.
 
 **Cloudflare Pages deploy steps**
 
@@ -458,7 +458,7 @@ Sidebar (exact reference structure): nav = **Dashboard, Workouts, Plans, Nutriti
 **Done when**
 
 - [ ] The app is deployed on Cloudflare Pages and every QA item passes in production.
-- [ ] Deep links (e.g. `/nutrition`) load directly without 404.
+- [x] Deep links (e.g. `/nutrition`) load directly without 404.
 - [ ] Build is green and the UI matches the reference across desktop and mobile.
 
 ---

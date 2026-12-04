@@ -35,7 +35,7 @@ function DayColumn({
   return (
     <div
       className={cn(
-        "flex min-h-[250px] flex-col rounded-2xl border p-1.5",
+        "flex min-h-[140px] flex-col rounded-2xl border p-1.5 sm:min-h-[250px]",
         count > 0 ? "border-primary/20 bg-primary-soft/25" : "border-line bg-[#FAFCFB]",
       )}
     >
@@ -206,8 +206,8 @@ export function PlanBuilder({ plan, initialDraft, lastSavedAt, onSaved }: PlanBu
             <p className="mt-1 text-[13px] text-muted">Tap a day to shape your week</p>
           </div>
 
-          <div className="mt-4 overflow-x-auto pb-1">
-            <div className="grid min-w-[600px] grid-cols-7 gap-1 sm:min-w-0">
+          <div className="mt-4 sm:overflow-x-auto sm:pb-1">
+            <div className="grid grid-cols-1 gap-2 sm:min-w-0 sm:grid-cols-7 sm:gap-1">
               {draft.days.map((day) => (
                 <DayColumn
                   key={day.day_of_week}

@@ -27,7 +27,7 @@ export const GOAL_TYPE_META: Record<GoalType, GoalTypeMeta> = {
   calories: {
     label: "Calories",
     title: "Calories goal",
-    description: "Stay within your daily budget",
+    description: "Compared with your logged total",
     unit: "kcal",
     placeholder: "2,200",
     integer: true,
@@ -35,7 +35,7 @@ export const GOAL_TYPE_META: Record<GoalType, GoalTypeMeta> = {
   workouts: {
     label: "Workouts",
     title: "Workouts goal",
-    description: "Show up a little more each week",
+    description: "Your logged sessions, all time",
     unit: "sessions",
     placeholder: "5",
     integer: true,

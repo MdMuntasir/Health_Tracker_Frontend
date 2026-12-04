@@ -58,7 +58,7 @@ function ReminderRow({ reminder }: { reminder: Reminder }) {
       <Toggle
         checked={reminder.is_active}
         disabled
-        label={`${reminder.title} (read-only until Phase 5)`}
+        label={`${reminder.title} (read-only summary — manage it on Reminders)`}
         className="!opacity-100"
       />
     </div>

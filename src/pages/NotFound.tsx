@@ -1,9 +1,14 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ArrowLeft, Compass, HeartPulse } from "lucide-react";
 import { useAuth } from "@/providers/AuthProvider";
 
 export default function NotFound() {
   const { isAuthenticated } = useAuth();
+
+  useEffect(() => {
+    document.title = "Page not found · Health Tracker";
+  }, []);
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center bg-canvas px-4 py-10 text-center">

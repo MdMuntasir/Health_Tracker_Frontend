@@ -1,0 +1,12 @@
+# Cloudflare Pages configuration (optional).
+#
+# Deploy with:
+#   npx wrangler pages deploy dist --project-name health-tracker-frontend
+#
+# `VITE_API_BASE_URL` is a build-time Vite variable, so set it in the Pages
+# project settings (Settings → Environment variables) or export it locally
+# before `npm run build`. It is intentionally not stored here; this repo ships
+# no secrets.
+name = "health-tracker-frontend"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-04"

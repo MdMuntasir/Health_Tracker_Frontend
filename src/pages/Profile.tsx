@@ -95,8 +95,8 @@ export default function Profile() {
         <p className="mt-1 text-[13px] text-muted">Manage the details that personalise your health snapshot.</p>
       </div>
 
-      <div className="grid gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
-        <Card className="h-fit">
+      <div className="grid min-w-0 gap-5 lg:grid-cols-[320px_minmax(0,1fr)]">
+        <Card className="h-fit min-w-0">
           <CardContent className="flex flex-col items-center pb-5 pt-7 text-center">
             <Avatar
               name={displayName}
@@ -144,7 +144,7 @@ export default function Profile() {
           </CardContent>
         </Card>
 
-        <Card>
+        <Card className="min-w-0">
           <CardHeader>
             <div>
               <CardTitle>Personal details</CardTitle>

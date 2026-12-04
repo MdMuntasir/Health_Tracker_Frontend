@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useLayoutEffect, useState } from "react";
 import { useFieldArray, useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -85,7 +85,7 @@ export function LogWorkoutDrawer({ open, onClose }: LogWorkoutDrawerProps) {
   const { fields, append, remove } = useFieldArray({ control, name: "exercises" });
 
   // Every time the drawer opens, start a fresh session dated today.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     reset({ date: toISODate(), exercises: [createExercise()] });
     setPickerOpen(false);

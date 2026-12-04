@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -119,7 +119,7 @@ export function ReminderDrawer({ open, reminder, onClose }: ReminderDrawerProps)
     mode: "onChange",
   });
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     reset(formValuesFor(reminder));
   }, [open, reminder, reset]);

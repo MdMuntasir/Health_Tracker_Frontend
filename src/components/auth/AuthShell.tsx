@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { HeartPulse } from "lucide-react";
 
 interface AuthShellProps {
@@ -10,6 +10,10 @@ interface AuthShellProps {
 
 /** Centered, on-brand auth surface used by Login and Register. */
 export function AuthShell({ title, subtitle, children, footer }: AuthShellProps) {
+  useEffect(() => {
+    document.title = `${title} · Health Tracker`;
+  }, [title]);
+
   return (
     <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-canvas px-4 py-10 sm:px-6">
       <div

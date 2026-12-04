@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -98,7 +98,7 @@ export function LogMetricsDrawer({ open, defaultDate, onClose }: LogMetricsDrawe
     mode: "onChange",
   });
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     reset(defaultValues(defaultDate));
   }, [open, defaultDate, reset]);

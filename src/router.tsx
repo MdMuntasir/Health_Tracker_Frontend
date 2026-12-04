@@ -3,6 +3,7 @@ import { createBrowserRouter } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { AppLayout } from "@/components/layout/AppLayout";
 import { ProtectedRoute, PublicOnlyRoute } from "@/components/auth/ProtectedRoute";
+import RouteError from "@/pages/RouteError";
 
 const Login = lazy(() => import("@/pages/Login"));
 const Register = lazy(() => import("@/pages/Register"));
@@ -35,13 +36,16 @@ export const router = createBrowserRouter([
   {
     path: "/login",
     element: <PublicOnlyRoute>{withSuspense(<Login />)}</PublicOnlyRoute>,
+    errorElement: <RouteError />,
   },
   {
     path: "/register",
     element: <PublicOnlyRoute>{withSuspense(<Register />)}</PublicOnlyRoute>,
+    errorElement: <RouteError />,
   },
   {
     element: <ProtectedRoute />,
+    errorElement: <RouteError />,
     children: [
       {
         element: <AppLayout />,
@@ -64,5 +68,6 @@ export const router = createBrowserRouter([
   {
     path: "*",
     element: withSuspense(<NotFound />),
+    errorElement: <RouteError />,
   },
 ]);

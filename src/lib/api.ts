@@ -223,7 +223,7 @@ async function request<T>(path: string, options: RequestOptions = {}): Promise<T
     signal?.removeEventListener("abort", abortFromCaller);
   }
 
-  if (response.status === 401 && auth && !skipAuthRedirect) {
+  if ((response.status === 401 || response.status === 403) && auth && !skipAuthRedirect) {
     const parsed = await parseErrorResponse(response);
     handleUnauthorized();
     throw parsed;
@@ -758,7 +758,7 @@ export const reportApi = {
       window.clearTimeout(timer);
     }
 
-    if (response.status === 401) {
+    if (response.status === 401 || response.status === 403) {
       const error = await parseErrorResponse(response);
       handleUnauthorized();
       throw error;

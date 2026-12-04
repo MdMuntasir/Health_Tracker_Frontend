@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { getErrorMessage, workoutApi } from "@/lib/api";
@@ -45,6 +46,24 @@ export function useExerciseLibrary() {
     gcTime: 24 * 60 * 60 * 1000,
     meta: { suppressErrorToast: true },
   });
+}
+
+/**
+ * Warm the static exercise library once the authenticated shell mounts, so the
+ * first Workouts drawer / plan modal opens instantly. Public data means this is
+ * safe before any user action; failures stay silent and the picker can retry.
+ */
+export function usePrefetchExerciseLibrary() {
+  const queryClient = useQueryClient();
+
+  useEffect(() => {
+    void queryClient.prefetchQuery({
+      queryKey: workoutKeys.exercises,
+      queryFn: () => workoutApi.exercises(),
+      staleTime: Number.POSITIVE_INFINITY,
+      gcTime: 24 * 60 * 60 * 1000,
+    });
+  }, [queryClient]);
 }
 
 function invalidateWorkoutData(queryClient: ReturnType<typeof useQueryClient>): void {

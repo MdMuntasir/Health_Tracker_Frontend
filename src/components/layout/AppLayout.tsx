@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Outlet, useLocation } from "react-router-dom";
 import { getPageMeta } from "@/lib/routes";
 import { useAuth } from "@/providers/AuthProvider";
@@ -8,6 +8,7 @@ import { Sidebar } from "@/components/layout/Sidebar";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { PageActionsProvider, PageActionsSlot } from "@/components/layout/PageActions";
 import { useReminderNotifications } from "@/hooks/useReminders";
+import { usePrefetchExerciseLibrary } from "@/hooks/useWorkouts";
 
 export function AppLayout() {
   const { user } = useAuth();
@@ -18,6 +19,12 @@ export function AppLayout() {
   // Reminders are client-scheduled only (the backend sends nothing). This runs
   // while any authenticated page is open and persists fired occurrences.
   useReminderNotifications();
+  usePrefetchExerciseLibrary();
+
+  useEffect(() => {
+    document.title =
+      meta.title === "Health Tracker" ? "Health Tracker" : `${meta.title} · Health Tracker`;
+  }, [meta.title]);
 
   return (
     <PageActionsProvider>

@@ -45,7 +45,11 @@ export function ProgressRing({
     <div
       className={cn("relative inline-flex shrink-0 items-center justify-center", className)}
       style={{ width: size, height: size }}
-      role="img"
+      role="progressbar"
+      aria-valuemin={0}
+      aria-valuemax={safeMax}
+      aria-valuenow={Math.round(Math.min(value, safeMax))}
+      aria-valuetext={`${Math.round(pct * 100)}%`}
       aria-label={ariaLabel ?? `${Math.round(pct * 100)}%`}
     >
       <svg width={size} height={size} className="-rotate-90" aria-hidden="true">

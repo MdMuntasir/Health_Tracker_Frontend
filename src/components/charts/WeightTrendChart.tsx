@@ -6,7 +6,11 @@ export function WeightTrendChart({ data }: { data: WeightPoint[] }) {
   const showDots = data.length <= 4;
 
   return (
-    <div className="h-[240px] w-full" aria-label="Weight trend over the last 30 days" role="img">
+    <div
+      className="h-full min-h-[240px] w-full"
+      aria-label="Weight trend over the last 30 days"
+      role="img"
+    >
       <ResponsiveContainer width="100%" height="100%">
         <AreaChart data={data} margin={{ top: 10, right: 10, left: 10, bottom: 0 }}>
           <defs>

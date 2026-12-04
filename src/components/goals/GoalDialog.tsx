@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from "react";
+import { useLayoutEffect, useId, useState } from "react";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { GOAL_TYPE_META, GOAL_TYPE_ORDER, goalInputValue } from "@/lib/goals";
@@ -30,7 +30,7 @@ export function GoalDialog({ open, goal, onClose }: GoalDialogProps) {
   const updateGoal = useUpdateGoal();
   const pending = createGoal.isPending || updateGoal.isPending;
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     setType(goal?.type ?? "weight");
     setTarget(goal ? goalInputValue(goal.target_value) : "");

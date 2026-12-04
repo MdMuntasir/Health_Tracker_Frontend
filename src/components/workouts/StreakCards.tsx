@@ -4,7 +4,7 @@ import { getErrorMessage } from "@/lib/api";
 import { formatDate } from "@/lib/dates";
 import { formatWorkoutCount } from "@/lib/workouts";
 import type { StreakStats } from "@/types/api";
-import { Badge, Button, Card, EmptyState, Skeleton } from "@/components/ui";
+import { Badge, Button, Card, EmptyState, ProgressBar, Skeleton } from "@/components/ui";
 
 function StreakCardSkeleton() {
   return (
@@ -75,6 +75,16 @@ export function StreakCards({ query }: { query: UseQueryResult<StreakStats> }) {
         <p className="mt-2 text-[12.5px] font-semibold text-accent-orange">
           {current === 1 ? "day" : "days"}
         </p>
+        <div className="mt-4">
+          <ProgressBar
+            value={current}
+            max={longest > 0 ? longest : 1}
+            tone="orange"
+            size="sm"
+            trackClassName="bg-accent-orange-soft"
+            ariaLabel={`${current} day streak out of a ${longest} day best`}
+          />
+        </div>
         <div className="mt-auto pt-4">
           <Badge tone="neutral" icon={<CalendarDays />}>
             {formatWorkoutCount(streak.total_workout_days)} total workout days

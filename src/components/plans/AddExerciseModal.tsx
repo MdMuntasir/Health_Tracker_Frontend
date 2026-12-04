@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useLayoutEffect, useMemo, useState } from "react";
 import { AlertCircle, Plus, RotateCcw, Search } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { getErrorMessage } from "@/lib/api";
@@ -71,7 +71,7 @@ export function AddExerciseModal({ open, day, onClose, onAdd }: AddExerciseModal
   const [weight, setWeight] = useState("");
   const [errors, setErrors] = useState<FieldErrors>({});
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     setSearch("");
     setCategory("all");

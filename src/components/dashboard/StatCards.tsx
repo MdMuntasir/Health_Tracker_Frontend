@@ -57,7 +57,9 @@ export function WorkoutStreakCard({ query }: { query: UseQueryResult<StreakStats
             <span className="text-[30px] font-bold leading-none tracking-[-0.02em] text-ink">
               {formatNumber(current)}
             </span>
-            <span className="text-[14px] font-medium text-body">days</span>
+            <span className="text-[14px] font-medium text-body">
+              {current === 1 ? "day" : "days"}
+            </span>
           </div>
           <p className="mt-2 text-[12px] text-muted">Longest: {formatNumber(longest)} days</p>
           <div className="mt-auto pt-5">

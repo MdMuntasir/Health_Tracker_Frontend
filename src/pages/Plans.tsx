@@ -31,9 +31,9 @@ function BuilderSkeleton() {
         <Skeleton className="h-5 w-40" />
         <Skeleton className="h-3 w-52" />
       </div>
-      <div className="mt-4 grid grid-cols-7 gap-2">
+      <div className="mt-4 grid grid-cols-1 gap-2 sm:grid-cols-7">
         {Array.from({ length: 7 }).map((_, index) => (
-          <Skeleton key={index} className="h-[250px] rounded-2xl" />
+          <Skeleton key={index} className="h-[140px] rounded-2xl sm:h-[250px]" />
         ))}
       </div>
     </Card>

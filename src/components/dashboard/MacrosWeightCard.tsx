@@ -146,7 +146,7 @@ export function MacrosWeightCard({
         </div>
       )}
 
-      <div className="mt-6 border-t border-line pt-5">
+      <div className="mt-6 flex flex-1 flex-col border-t border-line pt-5">
         <SectionHeader
           title="Weight Trend"
           description="Last 30 days · kg"
@@ -185,7 +185,7 @@ export function MacrosWeightCard({
             className="py-8"
           />
         ) : (
-          <div className="mt-2">
+          <div className="mt-2 min-h-[240px] flex-1">
             <WeightTrendChart data={trend} />
           </div>
         )}

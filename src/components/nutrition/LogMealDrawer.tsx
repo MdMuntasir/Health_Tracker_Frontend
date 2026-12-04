@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useLayoutEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -83,7 +83,7 @@ export function LogMealDrawer({ open, defaultDate, onClose, onSaved }: LogMealDr
   });
 
   // Fresh entry every time the drawer opens, dated the day being viewed.
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     reset({
       date: defaultDate,
