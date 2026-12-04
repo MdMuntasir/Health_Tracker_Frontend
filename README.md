@@ -73,12 +73,23 @@ Deep links work because `public/_redirects` contains the SPA fallback:
 The file is copied to `dist/_redirects` by Vite. The backend CORS policy allows browser calls from
 any origin, so no proxy or Pages Function is required.
 
-### Optional: Wrangler CLI
+### Do not add a `wrangler.toml`
 
-`wrangler.toml` sets the Pages project name and output directory. With `VITE_API_BASE_URL` exported
-in the shell, you can deploy the built output directly:
+This project intentionally ships **no** `wrangler.toml`. Cloudflare Pages has a known behavior where
+a Pages `wrangler.toml` causes dashboard environment variables to stop being injected into the build
+(the build log shows `Build environment variables: (none found)`). For this Vite app that means
+`VITE_API_BASE_URL` becomes undefined and the bundle falls back to `http://localhost:8000`.
+
+Keep the build configuration in the Pages dashboard instead:
+
+- Build command: `npm run build`
+- Build output directory: `dist`
+- Environment variable: `VITE_API_BASE_URL` (Production **and** Preview)
+
+For a manual CLI deploy, export the variable in the shell and deploy without a Wrangler config:
 
 ```bash
+export VITE_API_BASE_URL="https://4n6s34wjkxz643aru7v3wvdur40jqfbl.lambda-url.ap-south-1.on.aws"
 npm run build
 npx wrangler pages deploy dist --project-name health-tracker-frontend
 ```
@@ -117,7 +128,6 @@ src/
   types/         api.ts
   App.tsx, main.tsx, router.tsx
 public/          _redirects, favicon.svg
-wrangler.toml    Optional Cloudflare Pages configuration
 ```
 
 All routes except `/login`, `/register`, and the 404 page are protected. Route components are
