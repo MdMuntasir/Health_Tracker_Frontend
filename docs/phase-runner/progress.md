@@ -19,7 +19,7 @@
 | 5A | Goals page | verified | 1 | 56551d4 | build & tsc exit 0; coordinator re-ran 141-check headless Edge suite — PASS (create/edit/delete, query-param update), 0 console errors |
 | 5B | Reminders page | verified | 1 | 606e39d | build & tsc exit 0; 82/82 UI + 19/19 notification scheduler rerun PASS, 0 console errors |
 | 5C | Reports page | verified | 1 | 903683f | build & tsc exit 0; coordinator re-ran 108/108 headless Edge suite — PASS (weekly/monthly/export), 0 unexpected errors |
-| 6A | AI Planner | verified | 1 | pending | build & tsc exit 0; coordinator re-ran 67/67 headless Edge suite — PASS (workout/diet/insights, timeout/500, responsive), 0 normal console errors |
+| 6A | AI Planner | verified | 1 | d24d346 | build & tsc exit 0; coordinator re-ran 67/67 headless Edge suite — PASS (workout/diet/insights, timeout/500, responsive), 0 normal console errors |
 | 6B | AI Coach chat | pending | 0 | - | - |
 | 7 | Polish, QA & Cloudflare Deployment | pending | 0 | - | - |
 
