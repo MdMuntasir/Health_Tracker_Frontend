@@ -22,7 +22,7 @@
 | 5C | Reports page | verified | 1 | 903683f | build & tsc exit 0; coordinator re-ran 108/108 headless Edge suite — PASS (weekly/monthly/export), 0 unexpected errors |
 | 6A | AI Planner | verified | 1 | d24d346 | build & tsc exit 0; coordinator re-ran 67/67 headless Edge suite — PASS (workout/diet/insights, timeout/500, responsive), 0 normal console errors |
 | 6B | AI Coach chat | verified | 1 | 211e542 | build & tsc exit 0; coordinator re-ran 102/102 headless Edge suite — PASS (history/send/new/clear/timeout), 0 app console errors |
-| 7 | Polish, QA & Cloudflare Deployment | verified | 1 | pending | build & tsc exit 0; coordinator re-ran 61/61 functional + 41/41 a11y/responsive + 27/27 visual; API matrix 93/97 with 4 documented backend/test issues; preview deep links 200 |
+| 7 | Polish, QA & Cloudflare Deployment | verified | 1 | 1500bb4 | build & tsc exit 0; coordinator re-ran 61/61 functional + 41/41 a11y/responsive + 27/27 visual; API matrix 93/97 with 4 documented backend/test issues; preview deep links 200 |
 
 ## Pending user review
 
